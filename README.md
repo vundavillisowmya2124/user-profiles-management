@@ -66,4 +66,8 @@ npm run dev
 
 Then open the local link (e.g. http://localhost:5173/) in your browser.
 
+## Deployed Application Link:
+
+https://user-profiles-app-alpha.vercel.app
+
 This project demonstrates a complete frontend-only user management system built with React + Tailwind CSS, featuring responsive design, dynamic user interactions, and persistent local storage.
